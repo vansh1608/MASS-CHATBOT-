@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "eval_timestamp": "2026-09-08 16:41:48",
+    "judge_model": "openai/gpt-oss-20b",
+    "provider": "Groq",
+    "top_k": 4,
+    "threshold": 0.7,
+    "dataset": "c:\\Users\\Asus\\Desktop\\MASS\\DATA\\evaluation\\evalution\\golden data set.csv"
+  },
+  "summary": {
+    "total_test_cases": 30,
+    "mean_context_recall": 0.6167,
+    "mean_context_precision": 0.565,
+    "hit_rate_pct": 90.0,
+    "source_match_pct": 86.67,
+    "overall_score": 0.5908,
+    "passed": false
+  },
+  "test_cases": [
+    {
+      "id": 1,
+      "question": "What does the petroleum refining industry convert crude oil into?",
+      "expected_answer": "The petroleum refining industry converts crude oil into more than 2,500 refined products, including LPG, gasoline, kerosene, aviation fuel, diesel fuel, fuel oils, lubricating oils, and petrochemical feedstocks.",
+      "expected_source": "5.1_petroleum_refining.txt",
+      "retrieval_latency_sec": 3.108,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.75,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 fully contains the answer, giving perfect recall and hit, while the other chunks add unrelated detail, lowering precision."
+    },
+    {
+      "id": 2,
+      "question": "What factors largely determine a refinery's processing flow scheme?",
+      "expected_answer": "A refinery's processing flow scheme is largely determined by the composition of the crude oil feedstock and the selected slate of petroleum products.",
+      "expected_source": "5.1_petroleum_refining.txt",
+      "retrieval_latency_sec": 0.748,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "5.1_petroleum_refining.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.75,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 contains the exact answer, while the other chunks are irrelevant, giving high recall and good but not perfect precision."
+    },
+    {
+      "id": 3,
+      "question": "What are the three petroleum separation processes used in the first phase of refining?",
+      "expected_answer": "The three separation processes are atmospheric distillation, vacuum distillation, and light ends recovery (gas processing).",
+      "expected_source": "5.1_petroleum_refining.txt",
+      "retrieval_latency_sec": 0.733,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 contains the exact answer with all three processes."
+    },
+    {
+      "id": 4,
+      "question": "What is the purpose of petroleum conversion processes such as cracking and coking?",
+      "expected_answer": "They convert residual oils, fuel oils, and light ends into gasolines and other lighter fractions by breaking large petroleum molecules into smaller ones.",
+      "expected_source": "5.1_petroleum_refining.txt",
+      "retrieval_latency_sec": 0.714,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf",
+        "5.1_petroleum_refining.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 fully explains the conversion purpose, and Chunk 2 also supports it, while later chunks add minimal noise."
+    },
+    {
+      "id": 5,
+      "question": "What factors affect U.S. oil and natural gas well development costs?",
+      "expected_answer": "Well development costs are affected by drilling and completion efficiency, shifts toward longer and more complex wells, and oil and natural gas prices through their effect on drilling and completion service markets.",
+      "expected_source": "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.txt",
+      "retrieval_latency_sec": 1.329,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 6,
+      "question": "Which regions or plays were included in the EIA upstream cost study?",
+      "expected_answer": "The study covered five onshore regions, including the Bakken, Eagle Ford, and Marcellus plays, two plays in the Permian Basin (Midland and Delaware), and the offshore federal Gulf of Mexico.",
+      "expected_source": "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.txt",
+      "retrieval_latency_sec": 1.438,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 7,
+      "question": "What costs did the IHS study assess?",
+      "expected_answer": "The IHS study assessed capital and operating costs associated with drilling, completing, and operating wells and facilities.",
+      "expected_source": "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.txt",
+      "retrieval_latency_sec": 1.571,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 contains the exact answer, so recall is 1.0; other chunks add noise but the top chunk is highly relevant, giving high precision."
+    },
+    {
+      "id": 8,
+      "question": "Why are trends in upstream well development costs important?",
+      "expected_answer": "They are important because present and future cost trends help determine future U.S. oil and natural gas production under different possible future price scenarios.",
+      "expected_source": "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.txt",
+      "retrieval_latency_sec": 1.819,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 9,
+      "question": "What are the main purposes of well control in an oil and gas facility?",
+      "expected_answer": "Well control is used to control production rates, maximize production, and protect against uncontrolled releases of well fluids.",
+      "expected_source": "GS OIL AND GAS PROCESSING FACILITIES.txt",
+      "retrieval_latency_sec": 2.481,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+        "nep_jan_2018.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": false,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 10,
+      "question": "What are some challenges associated with well control?",
+      "expected_answer": "The challenges include changing well conditions, changing fluid properties, and sand erosion.",
+      "expected_source": "GS OIL AND GAS PROCESSING FACILITIES.txt",
+      "retrieval_latency_sec": 1.702,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "All retrieved chunks contain the required challenges and are relevant."
+    },
+    {
+      "id": 11,
+      "question": "What is the purpose of oil and gas gathering?",
+      "expected_answer": "Oil and gas gathering moves fluids to central processing, helps minimize cost, and provides production metering.",
+      "expected_source": "GS OIL AND GAS PROCESSING FACILITIES.txt",
+      "retrieval_latency_sec": 0.812,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 12,
+      "question": "What does the separation stage of an oil and gas processing facility do?",
+      "expected_answer": "Separation separates well fluids into oil, gas, water, and sand and also stabilizes the oil.",
+      "expected_source": "GS OIL AND GAS PROCESSING FACILITIES.txt",
+      "retrieval_latency_sec": 2.124,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+        "GS OIL AND GAS PROCESSING FACILITIES.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "All retrieved chunks contain the required facts and are relevant."
+    },
+    {
+      "id": 13,
+      "question": "What should emerging oil and gas producers do when using the governance guidelines?",
+      "expected_answer": "They should conduct an open consultation, decide priority objectives, determine the sequence of steps needed to achieve them, plan for success, develop an adaptable investment framework, and build change into the institutional governance structure.",
+      "expected_source": "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.txt",
+      "retrieval_latency_sec": 1.618,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Oil and Natural Gas Sector.pptx"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 14,
+      "question": "What are the five principles of good governance identified in the guidelines?",
+      "expected_answer": "The five principles are clarity of goals, roles and responsibilities; enablement to carry out assigned roles; transparency and accuracy of information; accountability of decision-making and performance; and sustainable development for future generations.",
+      "expected_source": "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.txt",
+      "retrieval_latency_sec": 1.363,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf"
+      ],
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "hit_at_k": 0,
+      "source_matched": true,
+      "judge_reason": "None of the retrieved chunks contain the five governance principles."
+    },
+    {
+      "id": 15,
+      "question": "What are some potential policy objectives for emerging oil and gas producers?",
+      "expected_answer": "The objectives include maximizing economic returns to the state, earning public trust and managing public expectations, increasing local content, increasing accountability, developing capable national organizations, attracting qualified investors, developing a strategic sector vision, and safeguarding the environment.",
+      "expected_source": "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.txt",
+      "retrieval_latency_sec": 1.461,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+        "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 16,
+      "question": "What areas of energy does the International Energy Agency examine?",
+      "expected_answer": "The IEA examines oil, gas and coal supply and demand, renewable energy technologies, electricity markets, energy efficiency, energy access, and demand-side management, among other energy issues.",
+      "expected_source": "IEA INTERNATIONAL ENERGY AGENCY.txt",
+      "retrieval_latency_sec": 1.601,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 17,
+      "question": "How many IEA Member countries and Association countries are identified in the document?",
+      "expected_answer": "The document identifies 32 IEA Member countries and 13 Association countries.",
+      "expected_source": "IEA INTERNATIONAL ENERGY AGENCY.txt",
+      "retrieval_latency_sec": 2.319,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.7,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "The top chunk contains the exact counts of 32 Member and 13 Association countries, though other chunks add noise."
+    },
+    {
+      "id": 18,
+      "question": "What does the IEA World Energy Outlook provide?",
+      "expected_answer": "The World Energy Outlook combines the latest energy data with scenario-based analysis of possible energy futures and their implications for energy security, access, and emissions.",
+      "expected_source": "IEA INTERNATIONAL ENERGY AGENCY.txt",
+      "retrieval_latency_sec": 1.938,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA Oil Market Report.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 19,
+      "question": "What was the forecast for global oil demand in 2026 in the May 2026 Oil Market Report?",
+      "expected_answer": "Global oil demand was forecast to contract by 420 kb/d year-on-year in 2026 to 104 mb/d.",
+      "expected_source": "IEA Oil Market Report.txt",
+      "retrieval_latency_sec": 1.52,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 20,
+      "question": "How much did global oil supply decline in April according to the May 2026 Oil Market Report?",
+      "expected_answer": "Global oil supply declined by a further 1.8 mb/d in April to 95.1 mb/d.",
+      "expected_source": "IEA Oil Market Report.txt",
+      "retrieval_latency_sec": 1.584,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 provides the exact decline figure and resulting supply, while the other chunks are irrelevant."
+    },
+    {
+      "id": 21,
+      "question": "What refinery crude throughput was forecast for the second quarter of 2026?",
+      "expected_answer": "Refinery crude throughputs were forecast to fall by 4.5 mb/d in the second quarter of 2026 to 78.7 mb/d.",
+      "expected_source": "IEA Oil Market Report.txt",
+      "retrieval_latency_sec": 1.762,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 22,
+      "question": "How much did global observed oil inventories decline in March and April?",
+      "expected_answer": "Global observed oil inventories declined by 129 million barrels in March and another 117 million barrels in April.",
+      "expected_source": "IEA Oil Market Report.txt",
+      "retrieval_latency_sec": 1.666,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf",
+        "IEA Oil Market Report.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 23,
+      "question": "Why does India have a strong focus on energy security according to the KPMG document?",
+      "expected_answer": "India is a net importer of almost all forms of energy, and its growing energy needs have intensified discussions about energy security.",
+      "expected_source": "KPMG Oil & Gas scenario in India.txt",
+      "retrieval_latency_sec": 1.662,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "nep_jan_2018.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "nep_jan_2018.pdf"
+      ],
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "hit_at_k": 0,
+      "source_matched": false,
+      "judge_reason": "None of the retrieved chunks mention India’s net import status or its focus on energy security."
+    },
+    {
+      "id": 24,
+      "question": "What level of investment in the energy sector was estimated for India over the following five years?",
+      "expected_answer": "The document states that India's rapidly growing economy requires around USD 120–150 billion of investment in the energy sector over the following five years.",
+      "expected_source": "KPMG Oil & Gas scenario in India.txt",
+      "retrieval_latency_sec": 1.402,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": false,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 25,
+      "question": "What type of participation does the KPMG document say is required in India's energy sector?",
+      "expected_answer": "It states that strong private-sector participation is required to complement the public sector and provide the required capabilities and technologies.",
+      "expected_source": "KPMG Oil & Gas scenario in India.txt",
+      "retrieval_latency_sec": 1.386,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf",
+        "nep_jan_2018.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": false,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 26,
+      "question": "What is the purpose of the Clean Air Act Section 111 emissions standards discussed in the oil and natural gas sector document?",
+      "expected_answer": "The standards apply to source categories that cause or significantly contribute to air pollution that may endanger public health or welfare, and standards are based on what can be achieved through the best system of emission reduction (BSER).",
+      "expected_source": "Oil and Natural Gas Sector.txt",
+      "retrieval_latency_sec": 1.508,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "Oil and Natural Gas Sector.pptx",
+        "Oil and Natural Gas Sector.pptx",
+        "Oil and Natural Gas Sector.pptx",
+        "5.1_petroleum_refining.pdf"
+      ],
+      "context_recall": 1.0,
+      "context_precision": 0.85,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Chunk 1 fully contains the purpose of Section 111 standards, while the other chunks add noise."
+    },
+    {
+      "id": 27,
+      "question": "What factors must EPA consider when determining BSER?",
+      "expected_answer": "EPA must consider cost, non-air-quality health and environmental impacts, energy requirements, and technology that has been adequately demonstrated.",
+      "expected_source": "Oil and Natural Gas Sector.txt",
+      "retrieval_latency_sec": 1.259,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "Oil and Natural Gas Sector.pptx",
+        "Oil and Natural Gas Sector.pptx",
+        "Oil and Natural Gas Sector.pptx",
+        "Oil and Natural Gas Sector.pptx"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 28,
+      "question": "What does the PNGRB document say about the role of oil and gas in the global energy system?",
+      "expected_answer": "It states that oil and gas remain the mainstay of global energy and economic growth, accounting for over half of global consumption.",
+      "expected_source": "PNGRB Overview of Oil and Gas Sector.txt",
+      "retrieval_latency_sec": 1.662,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    },
+    {
+      "id": 29,
+      "question": "What trend is expected for global oil demand according to the PNGRB document?",
+      "expected_answer": "Oil demand is projected to plateau soon, driven in part by electric vehicle adoption and improvements in fuel efficiency.",
+      "expected_source": "PNGRB Overview of Oil and Gas Sector.txt",
+      "retrieval_latency_sec": 1.667,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+        "IEA INTERNATIONAL ENERGY AGENCY.pdf"
+      ],
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "hit_at_k": 0,
+      "source_matched": true,
+      "judge_reason": "None of the retrieved chunks mention the projected plateau of oil demand or the role of EV adoption and fuel efficiency."
+    },
+    {
+      "id": 30,
+      "question": "What is the expected role of natural gas in the changing global energy mix according to the PNGRB document?",
+      "expected_answer": "Natural gas consumption continues to rise, particularly in regions replacing coal-fired power plants, where it can serve as a bridge fuel, although its future growth faces competition from renewables.",
+      "expected_source": "PNGRB Overview of Oil and Gas Sector.txt",
+      "retrieval_latency_sec": 1.789,
+      "num_chunks_retrieved": 4,
+      "retrieved_sources": [
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "PNGRB Overview of Oil and Gas Sector.pdf",
+        "PNGRB Overview of Oil and Gas Sector.pdf"
+      ],
+      "context_recall": 0.5,
+      "context_precision": 0.5,
+      "hit_at_k": 1,
+      "source_matched": true,
+      "judge_reason": "Evaluation fallback due to parsing error."
+    }
+  ]
+}

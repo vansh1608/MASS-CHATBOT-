@@ -1,0 +1,50 @@
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Testing & eval caches
+.pytest_cache/
+.deepeval/
+.coverage
+htmlcov/
+
+# Logs & runtime state
+logs/
+*.log
+
+# Local caches, model weights & generated artifacts
+DATA/cache/
+DATA/artifacts/
+DATA/retrieval/bm25/index.pkl
+DATA/memory/
+DATA/feedback/
+data/cache/
+data/artifacts/
+data/retrieval/bm25/index.pkl
+data/memory/
+data/feedback/
+
+# Backup zip archives
+app/*.zip
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

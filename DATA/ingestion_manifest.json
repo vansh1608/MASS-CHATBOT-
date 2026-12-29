@@ -1,0 +1,114 @@
+{
+  "run_id": "run-eb6e7a5c",
+  "started_at": "2026-08-24T14:29:39.265055",
+  "completed_at": "2026-08-24T15:15:03.065070",
+  "duration_seconds": 2723.8,
+  "collection": "mass_qa_multimodal",
+  "statistics": {
+    "documents": 10,
+    "pdf_count": 8,
+    "pptx_count": 2,
+    "pages": 792,
+    "slides": 106,
+    "text_elements": 17247,
+    "tables": 340,
+    "images": 1098,
+    "charts": 0,
+    "diagrams": 0,
+    "chunks": 2809,
+    "indexed_vectors": 2809,
+    "failed_documents": 0
+  },
+  "documents": [
+    {
+      "document_name": "5.1_petroleum_refining.pdf",
+      "document_id": "DOC-6dd2092b2d39",
+      "document_hash": "6dd2092b2d395080d07ac0a15797edf62bea7317ea798846db1d9f928ef99081",
+      "elements": 236,
+      "chunks": 52,
+      "indexed": 52,
+      "status": "success"
+    },
+    {
+      "document_name": "EIA Trends in U.S. Oil and Natural Gas Upstream Costs.pdf",
+      "document_id": "DOC-4cf9a3e6d672",
+      "document_hash": "4cf9a3e6d672502cbe1166f11f37f135815948768fac8ac16e7673b397c6f1e3",
+      "elements": 1931,
+      "chunks": 537,
+      "indexed": 537,
+      "status": "success"
+    },
+    {
+      "document_name": "GS OIL AND GAS PROCESSING FACILITIES.pdf",
+      "document_id": "DOC-b74fcf48d16c",
+      "document_hash": "b74fcf48d16c1e9c7fea490728ca3c12e33a52e1d3dae59b7608d59225bf6703",
+      "elements": 558,
+      "chunks": 158,
+      "indexed": 158,
+      "status": "success"
+    },
+    {
+      "document_name": "Guidelines for Good Governance in EMERGING OIL AND GAS PRODUCTION.pptx",
+      "document_id": "DOC-3e8e7924c731",
+      "document_hash": "3e8e7924c731956f915a11918e8f30c6e2bd33f4195f319caa1a368612c15c36",
+      "elements": 629,
+      "chunks": 74,
+      "indexed": 74,
+      "status": "success"
+    },
+    {
+      "document_name": "IEA INTERNATIONAL ENERGY AGENCY.pdf",
+      "document_id": "DOC-6f0845889562",
+      "document_hash": "6f0845889562d5a31ca9a0ff1dcdcde57e43aba03c672ccb99e8b2b9ec12c051",
+      "elements": 4447,
+      "chunks": 371,
+      "indexed": 371,
+      "status": "success"
+    },
+    {
+      "document_name": "IEA Oil Market Report.pdf",
+      "document_id": "DOC-c0d10643b623",
+      "document_hash": "c0d10643b62360a7c7fc348c63c44701a677e7bb0241408d9982d1359e0cfda6",
+      "elements": 3680,
+      "chunks": 287,
+      "indexed": 287,
+      "status": "success"
+    },
+    {
+      "document_name": "KPMG Oil & Gas scenario in India.pdf",
+      "document_id": "DOC-1a381654db8a",
+      "document_hash": "1a381654db8ae1fb6fc5f19bee1660c83ef9d7905547a7bb15c78369ffdc5d08",
+      "elements": 402,
+      "chunks": 76,
+      "indexed": 76,
+      "status": "success"
+    },
+    {
+      "document_name": "nep_jan_2018.pdf",
+      "document_id": "DOC-b2f980d58034",
+      "document_hash": "b2f980d58034221fade161e0224e8f25e89579ee9d464096560df95062ed99a5",
+      "elements": 6026,
+      "chunks": 1136,
+      "indexed": 1136,
+      "status": "success"
+    },
+    {
+      "document_name": "Oil and Natural Gas Sector.pptx",
+      "document_id": "DOC-6e49c3a32b89",
+      "document_hash": "6e49c3a32b899dbd36dd3c8c01d942a8affe6ecc3eae864db1fa4a4c2fa5dec6",
+      "elements": 317,
+      "chunks": 52,
+      "indexed": 52,
+      "status": "success"
+    },
+    {
+      "document_name": "PNGRB Overview of Oil and Gas Sector.pdf",
+      "document_id": "DOC-e37288a1d03d",
+      "document_hash": "e37288a1d03d7f27810891017c8802bfa6c3203e671b82c4ba9eefe9e49051eb",
+      "elements": 459,
+      "chunks": 66,
+      "indexed": 66,
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Version,Timestamp,Overall Score,Recall,Precision,Hit Rate,Source Match,Status,Top_K,Chunk Size,Chunk Overlap,Judge Model,Notes
+v1.0,2026-09-02 11:19:29,65.58%,72.33%,58.83%,90.0%,0.0%,NEEDS_IMPROVEMENT,4,600,80,openai/gpt-oss-20b,"Baseline hybrid retrieval (top_k=4, chunk_size=600)"
+v1.1,2026-09-02 11:50:31,54.67%,55.00%,54.33%,100.0%,86.7%,NEEDS_IMPROVEMENT,4,600,80,openai/gpt-oss-20b,Increased top_k to 5 and updated reranking
+v1.2,2026-09-09 09:40:04,70.58%,78.33%,62.83%,80.0%,86.7%,NEEDS_IMPROVEMENT,4,200,80,openai/gpt-oss-20b,
+v1.3,2026-09-09 11:16:06,71.33%,78.33%,64.33%,83.3%,86.7%,NEEDS_IMPROVEMENT,4,200,80,openai/gpt-oss-20b,2048-dim embeddings on two_hundred_2048
+v1.4,2026-09-10 10:56:55,70.75%,80.00%,61.50%,83.3%,86.7%,NEEDS_IMPROVEMENT,4,200,80,openai/gpt-oss-20b,
+v1.5,2026-09-10 12:21:15,66.08%,76.00%,56.17%,76.7%,86.7%,NEEDS_IMPROVEMENT,4,350,80,openai/gpt-oss-20b,
+v1.6,2026-09-10 12:53:16,66.50%,77.67%,55.33%,76.7%,86.7%,NEEDS_IMPROVEMENT,4,350,80,openai/gpt-oss-20b,350 chunk size with 2048-dim embeddings on three_fifty_2048
+v1.7,2026-09-10 15:14:51,81.67%,91.67%,71.67%,90.0%,100.0%,PASSED,4,350,80,openai/gpt-oss-20b,Stopword BM25 + L12 Reranker + Target Routing + Clean KPMG
